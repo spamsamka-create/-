@@ -1,0 +1,12 @@
+{
+  "name": "الطلعة PRO",
+  "short_name": "الطلعة",
+  "lang": "ar",
+  "dir": "rtl",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "./index.html",
+  "scope": "./",
+  "background_color": "#090c12",
+  "theme_color": "#090c12"
+}
