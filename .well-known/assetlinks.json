@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.spamsamka_create.twa",
+      "sha256_cert_fingerprints": [
+        "CB:F9:3D:9F:68:43:26:BC:F6:DD:9A:75:3A:29:FA:5D:B0:61:52:9D:0F:48:8B:77:20:DD:A0:B4:26:91:DB:83"
+      ]
+    }
+  }
+]
